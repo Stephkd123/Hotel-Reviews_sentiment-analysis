@@ -4,6 +4,7 @@ Exploring the dataset in detail and then use NLP techniques to gain new insights
 
 ## Dataset
 - **Source**: [Hotels dataset via kaggle](https://www.kaggle.com/datasets/jiashenliu/515k-hotel-reviews-data-in-europe?resource=download) (`Hotel_Review.csv`)
+- **Dashboard**: [tableau public viz](https://public.tableau.com/shared/GSN9MZP2X?:display_count=n&:origin=viz_share_link)
 - **515,738 Hotel_Reviews × 17 columns**: Hotel_Address, Additional_Number_of_Scoring, Review_Date, Average_Score, Hotel_Name, Reviewer_Nationality, Negative_Review,Review_Total_Negative_Word_Counts, Total_Number_of_Reviews, Positive_Review, Review_Total_Positive_Word_Counts, Total_Number_of_Reviews_Reviewer_Has_Given, Reviewer_Score, Tags, days_since_review, lat and lng. 
 
 ## Project Structure
